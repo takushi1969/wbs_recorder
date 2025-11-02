@@ -1,0 +1,12 @@
+@startuml
+skinparam actorStyle awesome
+skinparam packageStyle rectangle
+rectangle アプリ {
+		(時間記録)
+		(フロントアプリの確認)
+		(スクリーンロックの確認)
+		(経過時間の確認)
+}
+:ユーザ: --> (時間記録)
+@enduml
+
