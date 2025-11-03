@@ -1,8 +1,8 @@
 Website = "https://github.com/takushi1969/wbs_recorder"
 
 [Details]
-Icon = "images/account_tree.png"
-Name = "WBS recorder"
-ID = "com.github.takushi1969.wbs_recorder"
-Version = "0.1.0"
-Build = 1
+  Icon = "images/account_tree.png"
+  Name = "WBS recorder"
+  ID = "com.github.takushi1969.wbs_recorder"
+  Version = "0.1.0"
+  Build = 2
